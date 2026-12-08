@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Verificar informações em fontes confiáveis.",
     "Compreender por que modelos generativos alucinam.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
